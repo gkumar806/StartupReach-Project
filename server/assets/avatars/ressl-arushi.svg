@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Arushi Gandhi" data-founder="ressl-arushi">
+  <defs>
+    <linearGradient id="bg-ressl-arushi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#31102f"/>
+      <stop offset="100%" stop-color="#9d174d"/>
+    </linearGradient>
+    <radialGradient id="glow-ressl-arushi" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-ressl-arushi)"/>
+  <circle cx="200" cy="125" r="145" fill="url(#glow-ressl-arushi)"/>
+  <polygon points="320,24 378,108 262,108" fill="#ffffff08"/><circle cx="62" cy="68" r="34" fill="#f472b6" fill-opacity="0.14"/>
+  <path d="M130 108 C124 156, 128 220, 144 248 L256 248 C272 220, 276 156, 270 108 C266 60, 238 38, 200 38 C162 38, 134 60, 130 108 Z" fill="#18181b"/>
+  <path d="M174 176 L174 222 C174 236, 226 236, 226 222 L226 176 Z" fill="#b97856"/>
+  <path d="M88 300 C94 236, 134 214, 168 210 L200 248 L232 210 C266 214, 306 236, 312 300 Z" fill="#4c1d95"/>
+            <path d="M168 210 L200 258 L232 210 C216 218, 184 218, 168 210 Z" fill="#f5f3ff"/>
+  <ellipse cx="144" cy="132" rx="10" ry="15" fill="#c58462"/>
+  <ellipse cx="256" cy="132" rx="10" ry="15" fill="#c58462"/>
+  <path d="M146 112 C146 66, 254 66, 254 112 L254 138 C254 178, 228 200, 200 200 C172 200, 146 178, 146 138 Z" fill="#d99b78"/>
+  <path d="M144 108 C144 64, 170 46, 200 46 C230 46, 256 64, 256 108 C248 80, 224 72, 200 76 C176 72, 152 80, 144 108 Z" fill="#18181b"/>
+  <path d="M164 109 Q175 104 186 108" stroke="#18181b" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+  <path d="M214 108 Q225 104 236 109" stroke="#18181b" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="175" cy="125" rx="5.2" ry="5.5" fill="#18181b"/>
+  <ellipse cx="225" cy="125" rx="5.2" ry="5.5" fill="#18181b"/>
+  <circle cx="176.8" cy="123.2" r="1.6" fill="#ffffff"/>
+  <circle cx="226.8" cy="123.2" r="1.6" fill="#ffffff"/>
+  <path d="M200 124 L196 144 Q200 148 205 144" stroke="#b97856" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  
+  <path d="M186 164 Q200 171 214 163" stroke="#8c4435" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  
+</svg>

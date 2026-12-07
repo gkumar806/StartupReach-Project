@@ -1,0 +1,644 @@
+[
+  {
+    "id": "bolna",
+    "name": "Maitreya Wagh",
+    "role": "Co-founder & CEO",
+    "company": "Bolna AI",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "Voice AI orchestration for enterprises in India.",
+    "background": "Engineer turned consultant and AI founder, building voice infrastructure for India.",
+    "tags": [
+      "AI",
+      "voice",
+      "enterprise"
+    ],
+    "source": "https://www.ycombinator.com/companies/bolna-ai",
+    "color": "lavender",
+    "socials": {
+      "X": "https://x.com/maitreya_wagh"
+    },
+    "image": "/assets/avatars/bolna.svg"
+  },
+  {
+    "id": "razorpay",
+    "name": "Harshil Mathur",
+    "role": "Co-founder & CEO",
+    "company": "Razorpay",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "description": "Payments and financial products for Indian businesses.",
+    "background": "Co-founded Razorpay with Shashank Kumar after studying at IIT Roorkee.",
+    "tags": [
+      "fintech",
+      "payments",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/razorpay",
+    "color": "peach",
+    "socials": {
+      "LinkedIn": "https://in.linkedin.com/in/harshilmathur"
+    },
+    "image": "/assets/avatars/razorpay.svg"
+  },
+  {
+    "id": "yenmo",
+    "name": "Ashutosh Purohit",
+    "role": "Co-founder",
+    "company": "Yenmo",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "description": "Loans against mutual funds and shares.",
+    "background": "Previously worked at Navi and Swiggy, according to the company’s YC profile.",
+    "tags": [
+      "fintech",
+      "consumer",
+      "finance"
+    ],
+    "source": "https://www.ycombinator.com/companies/yenmo",
+    "color": "mint",
+    "image": "/assets/avatars/yenmo.svg"
+  },
+  {
+    "id": "algotest",
+    "name": "Raghav Malik",
+    "role": "Founder",
+    "company": "AlgoTest",
+    "sector": "Fintech",
+    "location": "Delhi",
+    "description": "Algorithmic options trading platform for Indian retail traders.",
+    "background": "Financial engineering at Columbia; previously worked in high-frequency trading and options market-making.",
+    "tags": [
+      "fintech",
+      "trading",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/industry/fintech/india",
+    "color": "blue",
+    "image": "/assets/avatars/algotest.svg"
+  },
+  {
+    "id": "bimaplan",
+    "name": "Vikul Goyal",
+    "role": "Founder",
+    "company": "Bimaplan",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "description": "Affordable insurance products for customers in India.",
+    "background": "A repeat founder, according to Y Combinator’s company directory.",
+    "tags": [
+      "fintech",
+      "insurance",
+      "consumer"
+    ],
+    "source": "https://www.ycombinator.com/companies/industry/fintech/india",
+    "color": "yellow",
+    "image": "/assets/avatars/bimaplan.svg"
+  },
+  {
+    "id": "ziffy",
+    "name": "Sanchal Ranjan",
+    "role": "Co-founder",
+    "company": "ZiffyHomes",
+    "sector": "Consumer",
+    "location": "Gurugram",
+    "description": "A co-living company focused on community and shared spaces.",
+    "background": "Co-founded ZiffyHomes with Saurabh Kumar, according to Y Combinator’s India directory.",
+    "tags": [
+      "consumer",
+      "community",
+      "marketplace"
+    ],
+    "source": "https://www.ycombinator.com/companies/industry/india",
+    "color": "rose",
+    "image": "/assets/avatars/ziffy.svg"
+  },
+  {
+    "id": "bolna-prateek",
+    "name": "Prateek Sachan",
+    "role": "Co-founder & CTO",
+    "company": "Bolna AI",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "Voice AI orchestration for enterprises in India.",
+    "background": "Previously built and scaled products at Zomato, Tata 1MG, BrowserStack and Atlassian.",
+    "tags": [
+      "AI",
+      "voice",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/bolna-ai",
+    "website": "https://bolna.ai",
+    "color": "lavender",
+    "image": "/assets/avatars/bolna-prateek.svg"
+  },
+  {
+    "id": "ressl-arushi",
+    "name": "Arushi Gandhi",
+    "role": "Co-founder & CEO",
+    "company": "Ressl AI",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A platform to train, benchmark and deploy autonomous agents.",
+    "background": "Previously at Microsoft, according to the company profile.",
+    "tags": [
+      "AI",
+      "agents",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/ressl-ai",
+    "website": "https://ressl.ai",
+    "color": "peach",
+    "image": "/assets/avatars/ressl-arushi.svg"
+  },
+  {
+    "id": "ressl-abhishek",
+    "name": "Abhishek E",
+    "role": "Co-founder & CTO",
+    "company": "Ressl AI",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A platform to train, benchmark and deploy autonomous agents.",
+    "background": "The company profile lists IIT Bombay in his background.",
+    "tags": [
+      "AI",
+      "agents",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/ressl-ai",
+    "website": "https://ressl.ai",
+    "color": "mint",
+    "image": "/assets/avatars/ressl-abhishek.svg"
+  },
+  {
+    "id": "ramain-shourya",
+    "name": "Shourya Vir Jain",
+    "role": "Co-founder & CEO",
+    "company": "RamAIn",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "Computer-use agents for enterprise workflows.",
+    "background": "Studied electrical engineering at IIT Delhi and previously worked at McKinsey.",
+    "tags": [
+      "AI",
+      "automation",
+      "enterprise"
+    ],
+    "source": "https://www.ycombinator.com/companies/ramain",
+    "website": "https://ramain.ai",
+    "color": "blue",
+    "image": "/assets/avatars/ramain-shourya.svg"
+  },
+  {
+    "id": "ramain-vansh",
+    "name": "Vansh Ramani",
+    "role": "Co-founder & CTO",
+    "company": "RamAIn",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "Computer-use agents for enterprise workflows.",
+    "background": "Studied computer science at IIT Delhi and researched machine learning at CMU.",
+    "tags": [
+      "AI",
+      "automation",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/ramain",
+    "website": "https://ramain.ai",
+    "color": "yellow",
+    "image": "/assets/avatars/ramain-vansh.svg"
+  },
+  {
+    "id": "clueso-akash",
+    "name": "Akash Anand",
+    "role": "Co-founder & CEO",
+    "company": "Clueso",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "AI tools for instructional videos and documentation.",
+    "background": "Co-founder and CEO of Clueso, according to its YC profile.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "video"
+    ],
+    "source": "https://www.ycombinator.com/companies/clueso",
+    "website": "https://clueso.io",
+    "color": "rose",
+    "image": "/assets/avatars/clueso-akash.svg"
+  },
+  {
+    "id": "clueso-neel",
+    "name": "Neel Balar",
+    "role": "Co-founder",
+    "company": "Clueso",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "AI tools for instructional videos and documentation.",
+    "background": "Studied engineering design and data science at IIT Madras.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "product"
+    ],
+    "source": "https://www.ycombinator.com/companies/clueso",
+    "website": "https://clueso.io",
+    "color": "lavender",
+    "socials": {
+      "LinkedIn": "https://www.linkedin.com/in/neelbalar7/"
+    },
+    "image": "/assets/avatars/clueso-neel.svg"
+  },
+  {
+    "id": "clueso-prajwal",
+    "name": "Prajwal Prakash",
+    "role": "Co-founder & CTO",
+    "company": "Clueso",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "AI tools for instructional videos and documentation.",
+    "background": "Studied computer science at IIT Madras and interned at Adobe AI.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/clueso",
+    "website": "https://clueso.io",
+    "color": "peach",
+    "socials": {
+      "LinkedIn": "https://www.linkedin.com/in/prajwalprakash2000/"
+    },
+    "image": "/assets/avatars/clueso-prajwal.svg"
+  },
+  {
+    "id": "peoplebox-abhinav",
+    "name": "Abhinav Chugh",
+    "role": "Co-founder & CEO",
+    "company": "Peoplebox.ai",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "An AI-native talent and performance management platform.",
+    "background": "Previously co-founded VideoCrisp; studied at IIT Delhi and UCD Smurfit.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "recruiting"
+    ],
+    "source": "https://www.ycombinator.com/companies/peoplebox",
+    "website": "https://www.peoplebox.ai",
+    "color": "mint",
+    "socials": {
+      "LinkedIn": "https://www.linkedin.com/in/abhinavchugh/"
+    },
+    "image": "/assets/avatars/peoplebox-abhinav.svg"
+  },
+  {
+    "id": "peoplebox-alagu",
+    "name": "Alagu M",
+    "role": "Co-founder",
+    "company": "Peoplebox.ai",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "An AI-native talent and performance management platform.",
+    "background": "Previously led product at Practo; holds an engineering degree from NIT Trichy.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "product"
+    ],
+    "source": "https://www.ycombinator.com/companies/peoplebox",
+    "website": "https://www.peoplebox.ai",
+    "color": "blue",
+    "image": "/assets/avatars/peoplebox-alagu.svg"
+  },
+  {
+    "id": "vahan-madhav",
+    "name": "Madhav Krishna",
+    "role": "Founder",
+    "company": "Vahan",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "An AI-powered recruitment platform for blue-collar workers in India.",
+    "background": "Has a background in AI and machine learning; studied AI at Columbia University.",
+    "tags": [
+      "AI",
+      "recruiting",
+      "marketplace"
+    ],
+    "source": "https://www.ycombinator.com/companies/vahan",
+    "website": "https://vahan.ai",
+    "color": "yellow",
+    "image": "/assets/avatars/vahan-madhav.svg"
+  },
+  {
+    "id": "lab0-onkar",
+    "name": "Onkar Borade",
+    "role": "Co-founder & CEO",
+    "company": "Lab0",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "Agentic systems for enterprise software implementations.",
+    "background": "Studied computer science at IIT Bombay and previously worked at Oracle.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "enterprise"
+    ],
+    "source": "https://www.ycombinator.com/companies/lab0",
+    "website": "https://lab0.ai",
+    "color": "rose",
+    "image": "/assets/avatars/lab0-onkar.svg"
+  },
+  {
+    "id": "lab0-lakshya",
+    "name": "Lakshya Gupta",
+    "role": "Co-founder & CTO",
+    "company": "Lab0",
+    "sector": "SaaS",
+    "location": "Bengaluru",
+    "description": "Agentic systems for enterprise software implementations.",
+    "background": "Studied computer science at IIT Bombay and was an early engineer at Emergent.",
+    "tags": [
+      "AI",
+      "SaaS",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/lab0",
+    "website": "https://lab0.ai",
+    "color": "lavender",
+    "image": "/assets/avatars/lab0-lakshya.svg"
+  },
+  {
+    "id": "explorex-mainak",
+    "name": "Mainak Sarkar",
+    "role": "Co-founder & CEO",
+    "company": "Explorex",
+    "sector": "Consumer",
+    "location": "Bengaluru",
+    "description": "A restaurant technology platform for dining operations.",
+    "background": "Met co-founder Pritam Khan at IIT Kharagpur.",
+    "tags": [
+      "product",
+      "consumer",
+      "marketplace"
+    ],
+    "source": "https://www.ycombinator.com/companies/explorex",
+    "website": "https://explorex.co",
+    "color": "peach",
+    "image": "/assets/avatars/explorex-mainak.svg"
+  },
+  {
+    "id": "explorex-pritam",
+    "name": "Pritam Khan",
+    "role": "Co-founder",
+    "company": "Explorex",
+    "sector": "Consumer",
+    "location": "Bengaluru",
+    "description": "A restaurant technology platform for dining operations.",
+    "background": "Previously worked at LinkedIn and met co-founder Mainak Sarkar at IIT Kharagpur.",
+    "tags": [
+      "software",
+      "consumer",
+      "marketplace"
+    ],
+    "source": "https://www.ycombinator.com/companies/explorex",
+    "website": "https://explorex.co",
+    "color": "mint",
+    "image": "/assets/avatars/explorex-pritam.svg"
+  },
+  {
+    "id": "decentro-rohit",
+    "name": "Rohit Taneja",
+    "role": "Founder",
+    "company": "Decentro",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "description": "A banking and payments API platform.",
+    "background": "Founder of Decentro, according to its YC profile.",
+    "tags": [
+      "fintech",
+      "payments",
+      "API"
+    ],
+    "source": "https://www.ycombinator.com/companies/decentro",
+    "website": "https://decentro.tech",
+    "color": "blue",
+    "image": "/assets/avatars/decentro-rohit.svg"
+  },
+  {
+    "id": "core-manik",
+    "name": "Manik Aggarwal",
+    "role": "Co-founder",
+    "company": "CORE",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "An open-source personal AI assistant.",
+    "background": "Previously a product manager at Velocity and data scientist at American Express.",
+    "tags": [
+      "AI",
+      "product",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/heysol",
+    "website": "https://getcore.me",
+    "color": "yellow",
+    "image": "/assets/avatars/core-manik.svg"
+  },
+  {
+    "id": "core-manoj",
+    "name": "Manoj Koncha",
+    "role": "Co-founder",
+    "company": "CORE",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "An open-source personal AI assistant.",
+    "background": "Previously led data engineering and backend teams at Velocity and Emtropy Labs.",
+    "tags": [
+      "AI",
+      "engineering",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/heysol",
+    "website": "https://getcore.me",
+    "color": "rose",
+    "image": "/assets/avatars/core-manoj.svg"
+  },
+  {
+    "id": "100x-shardul",
+    "name": "Shardul Lavekar",
+    "role": "Co-founder",
+    "company": "100x",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A no-code platform for AI automation.",
+    "background": "Previously co-founded Unlogged and led AI products at Airtel X Labs.",
+    "tags": [
+      "AI",
+      "automation",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/100x",
+    "website": "https://100x.bot",
+    "color": "lavender",
+    "image": "/assets/avatars/100x-shardul.svg"
+  },
+  {
+    "id": "100x-parth",
+    "name": "Parth Mudgal",
+    "role": "Co-founder",
+    "company": "100x",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A no-code platform for AI automation.",
+    "background": "Previously co-founded Unlogged, according to the company profile.",
+    "tags": [
+      "AI",
+      "automation",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/100x",
+    "website": "https://100x.bot",
+    "color": "peach",
+    "image": "/assets/avatars/100x-parth.svg"
+  },
+  {
+    "id": "meesho-vidit",
+    "name": "Vidit Aatrey",
+    "role": "Co-founder",
+    "company": "Meesho",
+    "sector": "Consumer",
+    "location": "Bengaluru",
+    "description": "An online marketplace for consumers and sellers in India.",
+    "background": "Studied at IIT Delhi; previously worked at ITC and InMobi.",
+    "tags": [
+      "consumer",
+      "marketplace",
+      "product"
+    ],
+    "source": "https://www.ycombinator.com/companies/meesho",
+    "website": "https://www.meesho.com",
+    "color": "mint",
+    "socials": {
+      "LinkedIn": "https://in.linkedin.com/in/vidit-aatrey-a3639120"
+    },
+    "image": "/assets/vidit.webp",
+    "imageCredit": "Photo by \"Yuva,editer\", CC BY 4.0, via Wikimedia Commons; cropped to fit.",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Meesho-CEO-Vidit-Aatrey.webp",
+    "imageLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "meesho-sanjeev",
+    "name": "Sanjeev Barnwal",
+    "role": "Co-founder",
+    "company": "Meesho",
+    "sector": "Consumer",
+    "location": "Bengaluru",
+    "description": "An online marketplace for consumers and sellers in India.",
+    "background": "Studied at IIT Delhi and previously worked at Sony in Japan.",
+    "tags": [
+      "consumer",
+      "marketplace",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/meesho",
+    "website": "https://www.meesho.com",
+    "color": "blue",
+    "image": "/assets/avatars/meesho-sanjeev.svg"
+  },
+  {
+    "id": "shortloop-sumit",
+    "name": "Sumit Mulchandani",
+    "role": "Co-founder & CTO",
+    "company": "ShortLoop",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "AI phone agents for automotive dealerships.",
+    "background": "Previously built technology for multiple startups.",
+    "tags": [
+      "AI",
+      "voice",
+      "software"
+    ],
+    "source": "https://www.ycombinator.com/companies/shortloop",
+    "website": "https://shortloop.dev",
+    "color": "yellow",
+    "image": "/assets/avatars/shortloop-sumit.svg"
+  },
+  {
+    "id": "router-alok",
+    "name": "Alok Bishoyi",
+    "role": "Co-founder & CEO",
+    "company": "RouterPlus",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A marketplace for AI inference providers.",
+    "background": "Previously managing director at AWL Inc; studied at IIT Bombay.",
+    "tags": [
+      "AI",
+      "infrastructure",
+      "enterprise"
+    ],
+    "source": "https://www.ycombinator.com/companies/routerplus",
+    "website": "https://routerplus.com",
+    "color": "rose",
+    "image": "/assets/avatars/router-alok.svg"
+  },
+  {
+    "id": "router-lakshmi",
+    "name": "Lakshmi Narayana Chappidi",
+    "role": "Co-founder & CTO",
+    "company": "RouterPlus",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A marketplace for AI inference providers.",
+    "background": "Previously CTO at Trupeer AI and worked at Samsung; studied at IIT Bombay.",
+    "tags": [
+      "AI",
+      "infrastructure",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/routerplus",
+    "website": "https://routerplus.com",
+    "color": "lavender",
+    "image": "/assets/avatars/router-lakshmi.svg"
+  },
+  {
+    "id": "adalat-arghya",
+    "name": "Arghya Bhattacharya",
+    "role": "Co-founder & CTO",
+    "company": "Adalat AI",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A nonprofit building AI tools for courts.",
+    "background": "Previously worked at Enterpret and Equal; studied at IIIT Hyderabad.",
+    "tags": [
+      "AI",
+      "NLP",
+      "engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/adalat-ai",
+    "website": "https://adalat.ai",
+    "color": "peach",
+    "image": "/assets/avatars/adalat-arghya.svg"
+  },
+  {
+    "id": "adalat-utkarsh",
+    "name": "Utkarsh Saxena",
+    "role": "Co-founder & CEO",
+    "company": "Adalat AI",
+    "sector": "AI / ML",
+    "location": "Bengaluru",
+    "description": "A nonprofit building AI tools for courts.",
+    "background": "Former Supreme Court of India law clerk; studied at Harvard and Oxford.",
+    "tags": [
+      "AI",
+      "legal",
+      "public"
+    ],
+    "source": "https://www.ycombinator.com/companies/adalat-ai",
+    "website": "https://adalat.ai",
+    "color": "mint",
+    "image": "/assets/avatars/adalat-utkarsh.svg"
+  }
+]
