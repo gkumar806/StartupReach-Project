@@ -1,5 +1,3 @@
-# 🚀 StartupReach
-
 # StartupReach
 
 ### Discover Founders. Build Connections. Create Opportunities.
