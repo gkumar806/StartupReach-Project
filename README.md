@@ -35,7 +35,7 @@ To make founder discovery and professional networking easier, smarter, and more 
 
 ---
 
-## 💡 The Problem
+## The Problem
 
 Finding the right startup founder to connect with is harder than it should be.
 
@@ -49,7 +49,7 @@ Students, developers, and early-career professionals often struggle with:
 
 **StartupReach bridges this gap using AI-powered founder discovery, semantic matching, and personalized cold-email generation.**
 
-## ✨ What is StartupReach?
+## What is StartupReach?
 
 StartupReach is a full-stack AI networking platform that helps candidates discover relevant Indian startup founders and initiate meaningful professional conversations.
 
@@ -67,9 +67,9 @@ Instead of manually searching hundreds of companies and writing repetitive email
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-### 1. 🔐 Dual-Role Authentication
+### 1. Dual-Role Authentication
 
 A complete authentication system with separate experiences for two types of users.
 
@@ -86,7 +86,7 @@ Features:
 - Independent user workspaces.
 - Persistent user sessions and data.
 
-### 2. 📄 AI-Powered Resume Intelligence
+### 2. AI-Powered Resume Intelligence
 
 Upload your resume and let Gemini AI help structure your professional background.
 
@@ -107,7 +107,7 @@ Capabilities:
 
 Users retain control over their extracted information and can review their profile details.
 
-### 3. 🧠 Semantic Founder Discovery
+### 3. Semantic Founder Discovery
 
 Find founders based on relevance rather than relying only on keyword searches.
 
@@ -142,7 +142,7 @@ The resulting similarity score helps identify founders whose professional backgr
 
 \</details>
 
-### 4. ✉️ AI-Powered Personalized Cold Emails
+### 4. AI-Powered Personalized Cold Emails
 
 Generate context-aware outreach emails instead of sending generic templates.
 
@@ -166,7 +166,7 @@ Additional capabilities:
 - Confirmation before sending.
 - Toast notifications for important actions.
 
-### 5. 👨‍💼 Founder Portal
+### 5. Founder Portal
 
 A dedicated workspace for startup founders.
 
@@ -182,7 +182,7 @@ Founders can:
 
 Founder profile changes are synchronized with the startup directory.
 
-### 6. 📊 Live Outreach Tracking
+### 6. Live Outreach Tracking
 
 Manage networking activities through a real-time outreach management system.
 
@@ -202,7 +202,7 @@ The event stream uses:
 
 The application also supports portal-based read tracking. Email open tracking is indicative and may be affected by email-client privacy features.
 
-### 7. 🎨 Modern User Experience
+### 7. Modern User Experience
 
 Designed to provide a polished, productivity-focused workspace.
 
@@ -218,7 +218,7 @@ Designed to provide a polished, productivity-focused workspace.
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 StartupReach follows a modular MERN architecture with Gemini AI services integrated into the backend.
 
@@ -226,7 +226,7 @@ StartupReach follows a modular MERN architecture with Gemini AI services integra
 
 ```mermaid
 flowchart TD
-    U["👤 User"] --> FE["React Frontend"]
+    U["User"] --> FE["React Frontend"]
     FE --> API["Node.js + Express API"]
 
     API --> AUTH["Authentication & Authorization"]
@@ -290,7 +290,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 
@@ -334,7 +334,7 @@ flowchart TD
 
 ---
 
-## ⚡ Gemini AI Integration & Automatic Failover
+## Gemini AI Integration & Automatic Failover
 
 StartupReach uses Google's Gemini API for multiple AI-powered workflows.
 
@@ -372,7 +372,7 @@ Model availability and API access depend on the Google Gemini API configuration.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 StartupReach/
@@ -407,7 +407,7 @@ StartupReach/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these instructions to run StartupReach locally.
 
@@ -504,7 +504,7 @@ npm run dev:client
 
 ---
 
-## 🧪 Testing
+## Testing
 
 StartupReach includes automated tests for important application workflows.
 
@@ -528,7 +528,7 @@ npm test
 
 ---
 
-## 🔒 Security & Responsible AI
+## Security & Responsible AI
 
 StartupReach is designed around user control, data security, and responsible AI-assisted communication.
 
@@ -546,7 +546,7 @@ StartupReach is designed around user control, data security, and responsible AI-
 
 ---
 
-## 🎯 What Makes StartupReach Different?
+## What Makes StartupReach Different?
 
 | Traditional Networking         | StartupReach                      |
 | ------------------------------ | --------------------------------- |
@@ -563,7 +563,7 @@ The central idea is simple:
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 Potential directions for expanding StartupReach:
 
